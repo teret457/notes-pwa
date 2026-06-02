@@ -1,0 +1,17 @@
+<div class="home-content">
+  <h2>Добавить заметку</h2>
+  <form id="note-form">
+    <input class="col-9" type="text" id="note-input" placeholder="Введите текст заметки" required>
+    <button class="primary" type="submit">Добавить</button>
+  </form>
+
+  <form id="reminder-form">
+    <input class="col-5" type="text" id="reminder-text" placeholder="Текст напоминания" required>
+    <input class="col-4" type="datetime-local" id="reminder-time" required>
+    <button class="success" type="submit">Напомнить</button>
+  </form>
+
+  <h2>Список заметок</h2>
+  <div id="notes-list"></div>
+  <p id="no-notes" style="text-align:center; color:#94a3b8; display:none;">Заметок пока нет</p>
+</div>
